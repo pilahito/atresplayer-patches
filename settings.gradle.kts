@@ -1,4 +1,4 @@
-rootProject.name = "morphe-patches-template"
+rootProject.name = "pilahito-atresplayer-patches"
 
 pluginManagement {
     repositories {
