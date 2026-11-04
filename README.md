@@ -15,6 +15,23 @@ Add `https://github.com/pilahito/atresplayer-patches` in Morphe Manager, or use 
 ## Patches
 
 <!-- PATCHES_START EXPANDED -->
+> **[v1.0.0](https://github.com/pilahito/atresplayer-patches/releases/tag/v1.0.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;1 patches total
+<details open>
+<summary>📦 atresplayer&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
+<br>
+
+**Package name:** `com.a3.sgt`
+
+**🎯 Supported versions:**
+
+| 5.8.0 |
+| :---: |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Remove ads](#remove-ads) | Skips the video ads requested through the Google IMA SDK. |  |
+
+</details>
 
 <!-- PATCHES_END -->
 
